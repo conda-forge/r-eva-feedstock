@@ -3,7 +3,7 @@
 
 package:
   name: r-eva
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c379893f6fdac1b36bd50e930001eed02e153db89afb9c053d984d0d0f3556e9
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
